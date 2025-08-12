@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background: linear-gradient(135deg, #000000, #0f0f0f);
+  color: #00ff88;
+  min-height: 100vh;
+}
+
+a {
+  color: #00ff88;
+  text-decoration: none;
+}
+
+input, button {
+  font-family: inherit;
+  outline: none;
+  border: none;
+}
